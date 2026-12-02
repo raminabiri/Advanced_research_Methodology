@@ -24,6 +24,8 @@
 از پیش‌نیازها و مبانی آغاز کنید، سپس نظریه و یکی از مسیرهای مرکزی CMA یا R را بخوانید. انتخاب هر دو نیز آزاد است. برای آمبرلا و بار بیماری، فاز تخصصی مربوط را ادامه دهید. [جدول انتخاب نرم‌افزار](00_admin/software_routes.md) توضیح می‌دهد هر روش به چه ابزاری نیاز دارد؛ CMA موتور همهٔ روش‌های پیشرفته نیست.
 
 - [سرفصل تفصیلی](00_admin/syllabus.md) و [وضعیت قابل خواندن برای داشبورد](00_admin/course_manifest.json)
+- [نقشه‌راه چک‌لیستی مرور نظام‌مند، متاآنالیز، آمبرلا و بار بیماری](00_admin/research_roadmaps.md)
+- [پیش‌درآمد شناخت انواع مقاله و طرح مطالعه در M01](phase1_sr_foundations/M01_review_types/lesson.md#article-designs)
 - [شیوه‌نامهٔ نویسنده](00_admin/writing_style_shared_fa.md) و [واژه‌نامه](00_admin/glossary.md)
 - [نقشهٔ ابزارها با مقاله‌های واقعی](00_admin/tool_map.md)
 - [Rayyan، Covidence، TERA، RevMan، Meta-Mar، MetaInsight و GRADEpro](online_tools/README.md)

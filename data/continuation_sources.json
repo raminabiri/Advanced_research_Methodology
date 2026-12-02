@@ -171,5 +171,103 @@
     ],
     "verified_date": "2026-12-02",
     "verification": "Crossref"
+  },
+  {
+    "doi": "10.1001/jama.289.23.3095",
+    "title": ["The Epidemiology of Major Depressive Disorder"],
+    "journal": ["JAMA"],
+    "verified_date": "2026-12-02",
+    "verification": "Crossref"
+  },
+  {
+    "doi": "10.1136/bmj.2.4682.739",
+    "title": ["Smoking and Carcinoma of the Lung"],
+    "journal": ["BMJ"],
+    "verified_date": "2026-12-02",
+    "verification": "Crossref"
+  },
+  {
+    "doi": "10.1136/bmj.n604",
+    "title": ["Associations of healthy lifestyle and socioeconomic status with mortality and incident cardiovascular disease: two prospective cohort studies"],
+    "journal": ["BMJ"],
+    "verified_date": "2026-12-02",
+    "verification": "Crossref"
+  },
+  {
+    "doi": "10.1542/peds.2021-053925",
+    "title": ["Vaccine Administration in Children’s Hospitals"],
+    "journal": ["Pediatrics"],
+    "verified_date": "2026-12-02",
+    "verification": "Crossref"
+  },
+  {
+    "doi": "10.1056/NEJMoa2021436",
+    "title": ["Dexamethasone in Hospitalized Patients with Covid-19"],
+    "journal": ["New England Journal of Medicine"],
+    "verified_date": "2026-12-02",
+    "verification": "Crossref"
+  },
+  {
+    "doi": "10.1371/journal.pone.0268382",
+    "title": ["Diagnostic accuracy of non-invasive detection of SARS-CoV-2 infection by canine olfaction"],
+    "journal": ["PLOS ONE"],
+    "verified_date": "2026-12-02",
+    "verification": "Crossref"
+  },
+  {
+    "doi": "10.1097/01.NAJ.0001027120.47979.e4",
+    "title": ["Original Research: The Lived Experiences of Nurses as Patients: A Qualitative Study"],
+    "journal": ["AJN, American Journal of Nursing"],
+    "verified_date": "2026-12-02",
+    "verification": "Crossref"
+  },
+  {
+    "doi": "10.1186/s12889-022-14797-z",
+    "title": ["Spatial analysis of measles vaccination coverage in the State of São Paulo"],
+    "journal": ["BMC Public Health"],
+    "verified_date": "2026-12-02",
+    "verification": "Crossref"
+  },
+  {
+    "doi": "10.1177/00494755231201664",
+    "title": ["Mycetoma case series in Somalia"],
+    "journal": ["Tropical Doctor"],
+    "verified_date": "2026-12-02",
+    "verification": "Crossref"
+  },
+  {
+    "doi": "10.2147/ndt.s466260",
+    "title": ["Clinical Utility of Zuranolone for Postpartum Depression: A Narrative Review"],
+    "journal": ["Neuropsychiatric Disease and Treatment"],
+    "verified_date": "2026-12-02",
+    "verification": "Crossref"
+  },
+  {
+    "doi": "10.1016/j.pec.2020.09.017",
+    "title": ["Language barriers between nurses and patients: A scoping review"],
+    "journal": ["Patient Education and Counseling"],
+    "verified_date": "2026-12-02",
+    "verification": "Crossref"
+  },
+  {
+    "doi": "10.1111/jar.13045",
+    "title": ["Adults with intellectual disabilities and third-wave therapies: A systematic review and meta-ethnography"],
+    "journal": ["Journal of Applied Research in Intellectual Disabilities"],
+    "verified_date": "2026-12-02",
+    "verification": "Crossref"
+  },
+  {
+    "doi": "10.1016/j.ijom.2021.11.009",
+    "title": ["Management of temporomandibular disorders: a rapid review of systematic reviews and guidelines"],
+    "journal": ["International Journal of Oral and Maxillofacial Surgery"],
+    "verified_date": "2026-12-02",
+    "verification": "Crossref"
+  },
+  {
+    "doi": "10.1002/14651858.CD014758.pub3",
+    "title": ["Interventions for myopia control in children: a living systematic review and network meta-analysis"],
+    "journal": ["Cochrane Database of Systematic Reviews"],
+    "verified_date": "2026-12-02",
+    "verification": "Crossref"
   }
 ]

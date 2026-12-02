@@ -2,6 +2,8 @@
 
 این فهرست برای مسیر خودآموز و نمایش آینده در Streamlit است؛ داشبورد هنوز ساخته نشده است. هر پیوند به کارگاهی با جدول آموزشی تکمیل‌شده، مقالهٔ واقعی، تمرین و پاسخ می‌رسد. جدول‌ها گزیده‌اند؛ تکمیل کامل فرم رسمی و داوری نهایی همهٔ مقاله‌ها ادعا نمی‌شود. منبع و فیلم در پایان همان صفحه‌اند.
 
+برای مسیر اجرایی، جدول ابزارها را با [نقشه‌راه چک‌لیستی دوره](research_roadmaps.md) بخوانید؛ آن صفحه ابزار هر گام را به درس مربوط پیوند می‌دهد.
+
 | ابزار | مرحله | آموزش و جدول حل‌شده | تمرین | پاسخ |
 |---|---|---|---|---|
 | PRISMA-P | ۲ | [کارگاه](../phase1_sr_foundations/M03_protocol_registration/lesson.md#tool-workshop) | [تمرین](../phase1_sr_foundations/M03_protocol_registration/exercises.md#tool-exercises) | [پاسخ](../phase1_sr_foundations/M03_protocol_registration/solutions.md#tool-solutions) |
