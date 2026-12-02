@@ -138,5 +138,38 @@
     ],
     "verified_date": "2026-12-01",
     "verification": "Crossref"
+  },
+  {
+    "doi": "10.1002/14651858.CD014963.pub2",
+    "title": [
+      "Systemic corticosteroids for the treatment of COVID-19: Equity-related analyses and update on evidence"
+    ],
+    "journal": [
+      "Cochrane Database of Systematic Reviews"
+    ],
+    "verified_date": "2026-12-02",
+    "verification": "Crossref"
+  },
+  {
+    "doi": "10.1136/bmj-2023-076754",
+    "title": [
+      "ROB-ME: a tool for assessing risk of bias due to missing evidence in systematic reviews with meta-analysis"
+    ],
+    "journal": [
+      "BMJ"
+    ],
+    "verified_date": "2026-12-02",
+    "verification": "Crossref"
+  },
+  {
+    "doi": "10.3389/fpubh.2026.1743075",
+    "title": [
+      "Implementation effectiveness, barriers, and real-world outcomes of neuromuscular training programs for ACL injury prevention in female athletes: systematic review with narrative synthesis using SWiM framework"
+    ],
+    "journal": [
+      "Frontiers in Public Health"
+    ],
+    "verified_date": "2026-12-02",
+    "verification": "Crossref"
   }
 ]

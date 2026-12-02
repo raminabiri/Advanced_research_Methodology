@@ -5,3 +5,6 @@
 [درس و منابع پایانی](lesson.md) · [تمرین](exercises.md) · [پاسخ](solutions.md).
 
 [کارگاه ابزار](lesson.md#tool-workshop) · [تمرین مقالهٔ واقعی](exercises.md#tool-exercises) · [پاسخ ابزار](solutions.md#tool-solutions).
+
+
+[گزارش بازنویسی محلی](../../00_admin/rewrite_report.md)؛ وضعیت نگارش از تأیید علمی و اجرای رابط جداست.
