@@ -8,7 +8,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "prerequisite_checklist_2026-12-01",
+    "learning_completeness_verified": false
   },
   {
     "phase": 0,
@@ -19,7 +21,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 1,
@@ -31,10 +35,10 @@
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
     "independent_expert_review": false,
-    "content_revision": "execution_oriented_pilot_2026-11-15",
+    "content_revision": "educational_rewrite_2026-11-16",
     "author_approval": "pending_user_review",
-    "worked_example": "worked_example.md",
-    "workbook": "workbook.md",
+    "worked_example": "lesson.md#worked-example",
+    "workbook": "exercises.md#project-workbook",
     "learning_completeness_verified": false
   },
   {
@@ -46,7 +50,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 1,
@@ -57,7 +63,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 1,
@@ -68,7 +76,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 1,
@@ -79,7 +89,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 1,
@@ -90,7 +102,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 1,
@@ -101,7 +115,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 1,
@@ -112,7 +128,37 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
+  },
+  {
+    "phase": 1,
+    "module": "M09_scoping_review",
+    "path": "phase1_sr_foundations/M09_scoping_review",
+    "lesson": true,
+    "exercises": true,
+    "solutions": true,
+    "r_execution_verified": false,
+    "cma_gui_execution_verified": null,
+    "independent_expert_review": false,
+    "content_revision": "optional_track_2026-12-01",
+    "author_approval": "pending_user_review",
+    "learning_completeness_verified": false
+  },
+  {
+    "phase": 1,
+    "module": "M10_qualitative_evidence_synthesis",
+    "path": "phase1_sr_foundations/M10_qualitative_evidence_synthesis",
+    "lesson": true,
+    "exercises": true,
+    "solutions": true,
+    "r_execution_verified": false,
+    "cma_gui_execution_verified": null,
+    "independent_expert_review": false,
+    "content_revision": "optional_track_2026-12-01",
+    "author_approval": "pending_user_review",
+    "learning_completeness_verified": false
   },
   {
     "phase": 2,
@@ -123,7 +169,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 2,
@@ -134,7 +182,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 2,
@@ -145,7 +195,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 2,
@@ -156,7 +208,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 2,
@@ -167,7 +221,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 2,
@@ -178,7 +234,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 2,
@@ -189,7 +247,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 2,
@@ -200,7 +260,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 2,
@@ -211,7 +273,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 3,
@@ -222,7 +286,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": false,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 3,
@@ -233,7 +299,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": false,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 3,
@@ -244,7 +312,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": false,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 3,
@@ -255,7 +325,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": false,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 3,
@@ -266,7 +338,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": false,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 3,
@@ -277,7 +351,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": false,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 4,
@@ -288,7 +364,9 @@
     "solutions": true,
     "r_execution_verified": true,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 4,
@@ -299,7 +377,9 @@
     "solutions": true,
     "r_execution_verified": true,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 4,
@@ -310,7 +390,9 @@
     "solutions": true,
     "r_execution_verified": true,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 4,
@@ -321,7 +403,9 @@
     "solutions": true,
     "r_execution_verified": true,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 4,
@@ -332,7 +416,9 @@
     "solutions": true,
     "r_execution_verified": true,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 4,
@@ -343,7 +429,9 @@
     "solutions": true,
     "r_execution_verified": true,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 4,
@@ -354,7 +442,9 @@
     "solutions": true,
     "r_execution_verified": true,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 4,
@@ -365,7 +455,9 @@
     "solutions": true,
     "r_execution_verified": true,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 5,
@@ -376,7 +468,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 5,
@@ -387,7 +481,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 5,
@@ -398,7 +494,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 5,
@@ -409,7 +507,9 @@
     "solutions": true,
     "r_execution_verified": true,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 5,
@@ -420,7 +520,9 @@
     "solutions": true,
     "r_execution_verified": true,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 6,
@@ -431,7 +533,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 6,
@@ -442,7 +546,9 @@
     "solutions": true,
     "r_execution_verified": true,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 6,
@@ -453,7 +559,9 @@
     "solutions": true,
     "r_execution_verified": true,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 6,
@@ -464,7 +572,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 6,
@@ -475,7 +585,9 @@
     "solutions": true,
     "r_execution_verified": true,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 6,
@@ -486,7 +598,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 6,
@@ -497,7 +611,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 7,
@@ -508,7 +624,9 @@
     "solutions": true,
     "r_execution_verified": true,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 7,
@@ -519,7 +637,9 @@
     "solutions": true,
     "r_execution_verified": true,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 7,
@@ -530,7 +650,9 @@
     "solutions": true,
     "r_execution_verified": true,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 7,
@@ -541,7 +663,9 @@
     "solutions": true,
     "r_execution_verified": true,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 7,
@@ -552,7 +676,9 @@
     "solutions": true,
     "r_execution_verified": true,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 7,
@@ -563,7 +689,9 @@
     "solutions": true,
     "r_execution_verified": true,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 7,
@@ -574,7 +702,9 @@
     "solutions": true,
     "r_execution_verified": true,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 7,
@@ -585,7 +715,9 @@
     "solutions": true,
     "r_execution_verified": true,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 8,
@@ -596,7 +728,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 8,
@@ -607,7 +741,9 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   },
   {
     "phase": 8,
@@ -618,6 +754,8 @@
     "solutions": true,
     "r_execution_verified": false,
     "cma_gui_execution_verified": null,
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "content_revision": "educational_rewrite_2026-11-16",
+    "learning_completeness_verified": false
   }
 ]

@@ -1,0 +1,678 @@
+{
+  "updated": "2026-12-01",
+  "scope": "Prerequisite checklist revised; two optional phase 1 pathways authored locally; prior 56-module status retained",
+  "author_approval": "not inferred",
+  "modules": [
+    {
+      "path": "phase0_prerequisites/M01_epi_stats_refresher",
+      "phase": 0,
+      "status": "updated_local",
+      "validation": "Converted from an introductory statistics lesson to a prerequisite checklist and self-assessment; not a statistics or research-methods course",
+      "internal_review": {
+        "status": "not_independently_reviewed",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "path": "phase0_prerequisites/M02_tools_setup",
+      "phase": 0,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase1_sr_foundations/M01_review_types",
+      "phase": 1,
+      "status": "rewritten_local",
+      "validation": "structure and source/provenance review",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase1_sr_foundations/M02_research_question",
+      "phase": 1,
+      "status": "rewritten_local",
+      "validation": "structure and source/provenance review",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase1_sr_foundations/M03_protocol_registration",
+      "phase": 1,
+      "status": "rewritten_local",
+      "validation": "structure and source/provenance review",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase1_sr_foundations/M04_systematic_search",
+      "phase": 1,
+      "status": "rewritten_local",
+      "validation": "structure and source/provenance review",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase1_sr_foundations/M05_screening",
+      "phase": 1,
+      "status": "rewritten_local",
+      "validation": "structure and source/provenance review",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase1_sr_foundations/M06_data_extraction",
+      "phase": 1,
+      "status": "rewritten_local",
+      "validation": "structure and source/provenance review",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase1_sr_foundations/M07_risk_of_bias",
+      "phase": 1,
+      "status": "rewritten_local",
+      "validation": "structure and source/provenance review",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase1_sr_foundations/M08_reporting_appraisal",
+      "phase": 1,
+      "status": "rewritten_local",
+      "validation": "structure and source/provenance review",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase1_sr_foundations/M09_scoping_review",
+      "phase": 1,
+      "status": "written_local",
+      "validation": "Crossref DOI metadata verified; lesson, exercise, solution, and local navigation added; independent review pending",
+      "internal_review": {
+        "status": "not_independently_reviewed"
+      }
+    },
+    {
+      "path": "phase1_sr_foundations/M10_qualitative_evidence_synthesis",
+      "phase": 1,
+      "status": "written_local",
+      "validation": "Crossref DOI metadata verified; lesson, exercise, solution, and local navigation added; independent review pending",
+      "internal_review": {
+        "status": "not_independently_reviewed"
+      }
+    },
+    {
+      "path": "phase2_meta_analysis_theory/M09_effect_sizes",
+      "phase": 2,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase2_meta_analysis_theory/M10_fixed_random_models",
+      "phase": 2,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase2_meta_analysis_theory/M11_heterogeneity",
+      "phase": 2,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase2_meta_analysis_theory/M12_forest_subgroup_sensitivity",
+      "phase": 2,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase2_meta_analysis_theory/M13_publication_bias",
+      "phase": 2,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase2_meta_analysis_theory/M14_meta_regression",
+      "phase": 2,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase2_meta_analysis_theory/M15_rare_events",
+      "phase": 2,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase2_meta_analysis_theory/M16_prevalence_proportions",
+      "phase": 2,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase2_meta_analysis_theory/M17_grade_certainty",
+      "phase": 2,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase3_cma_track/C01_environment_data_entry",
+      "phase": 3,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase3_cma_track/C02_basic_meta_analysis",
+      "phase": 3,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase3_cma_track/C03_forest_heterogeneity_subgroups",
+      "phase": 3,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase3_cma_track/C04_publication_bias_metaregression",
+      "phase": 3,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase3_cma_track/C05_prevalence_rare_multiple_outcomes",
+      "phase": 3,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase3_cma_track/C06_full_project",
+      "phase": 3,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase4_r_track/R01_r_basics",
+      "phase": 4,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase4_r_track/R02_data_prep_escalc",
+      "phase": 4,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase4_r_track/R03_meta_metafor_models",
+      "phase": 4,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase4_r_track/R04_heterogeneity_influence",
+      "phase": 4,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase4_r_track/R05_pubbias_metaregression",
+      "phase": 4,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase4_r_track/R06_prevalence_rare_events",
+      "phase": 4,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase4_r_track/R07_multilevel_dependent",
+      "phase": 4,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase4_r_track/R08_reproducible_reporting",
+      "phase": 4,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase5_umbrella_review/M18_rationale_prior",
+      "phase": 5,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase5_umbrella_review/M19_question_search_selection",
+      "phase": 5,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase5_umbrella_review/M20_amstar2_robis",
+      "phase": 5,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase5_umbrella_review/M21_overlap_cca_groove",
+      "phase": 5,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase5_umbrella_review/M22_credibility_metaumbrella",
+      "phase": 5,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase6_burden_of_disease/M23_concepts_history",
+      "phase": 6,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase6_burden_of_disease/M24_metrics_daly",
+      "phase": 6,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase6_burden_of_disease/M25_gbd_methods",
+      "phase": 6,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase6_burden_of_disease/M26_gbd_results_tool",
+      "phase": 6,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase6_burden_of_disease/M27_secondary_analyses",
+      "phase": 6,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase6_burden_of_disease/M28_national_subnational",
+      "phase": 6,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase6_burden_of_disease/M29_critique_ethics_writing",
+      "phase": 6,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase7_advanced_methods/M30_diagnostic_accuracy",
+      "phase": 7,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase7_advanced_methods/M31_network_meta_analysis",
+      "phase": 7,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase7_advanced_methods/M32_dose_response",
+      "phase": 7,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase7_advanced_methods/M33_multilevel_multivariate",
+      "phase": 7,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase7_advanced_methods/M34_bayesian",
+      "phase": 7,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase7_advanced_methods/M35_ipd_living_rapid_automation",
+      "phase": 7,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase7_advanced_methods/M39_masem",
+      "phase": 7,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase7_advanced_methods/M40_power_analysis",
+      "phase": 7,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase8_capstone/M36_manuscript_writing",
+      "phase": 8,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase8_capstone/M37_presentations_peer_review",
+      "phase": 8,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    },
+    {
+      "path": "phase8_capstone/M38_final_defense",
+      "phase": 8,
+      "status": "rewritten_local",
+      "validation": "local structure/provenance; worked teaching decisions and transfer answers reviewed",
+      "internal_review": {
+        "status": "completed_with_documented_limits",
+        "date": "2026-11-16",
+        "report": "outputs/validation/final_audit/README.md"
+      }
+    }
+  ],
+  "online_companions": [
+    {
+      "path": "online_tools/O01_rayyan",
+      "status": "rewritten_local",
+      "gui_execution_verified": false
+    },
+    {
+      "path": "online_tools/O02_covidence",
+      "status": "rewritten_local",
+      "gui_execution_verified": false
+    },
+    {
+      "path": "online_tools/O03_tera",
+      "status": "rewritten_local",
+      "gui_execution_verified": false
+    },
+    {
+      "path": "online_tools/O04_revman",
+      "status": "rewritten_local",
+      "gui_execution_verified": false
+    },
+    {
+      "path": "online_tools/O05_metamar",
+      "status": "rewritten_local",
+      "gui_execution_verified": true,
+      "verified_scope": "BCG RR/Inverse/REML/HK on Classic v4.0.2 only"
+    },
+    {
+      "path": "online_tools/O06_metainsight",
+      "status": "rewritten_local",
+      "gui_execution_verified": false
+    },
+    {
+      "path": "online_tools/O07_gradepro",
+      "status": "rewritten_local",
+      "gui_execution_verified": false
+    }
+  ]
+}

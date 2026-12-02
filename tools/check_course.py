@@ -4,7 +4,7 @@ from pathlib import Path
 import re,json,csv,hashlib
 r=Path(__file__).resolve().parents[1]
 manifest=json.loads((r/'00_admin/course_manifest.json').read_text())
-assert len(manifest)==56
+assert len(manifest)==58
 broken=[]
 for p in r.rglob('*.md'):
  if any(x.startswith('.') for x in p.relative_to(r).parts):continue
@@ -69,7 +69,7 @@ assert len(rows('data/phase7/metainsight_senn_arms.csv'))==53
 assert len(rows('data/phase7/dementia.csv'))==33
 w=rows('outputs/phase7/M32_nonlinearity_Wald.csv')[0]
 assert int(w['df'])==1 and 0<=float(w['p'])<=1
-print('PASS: 56 core modules through phase 8; seven online companions; zero broken local links.')
+print('PASS: 58 modules through phase 8, including two optional phase 1 pathways; seven online companions; zero broken local links.')
 print('PASS: 13 specialist R scripts match successful execution provenance and data invariants.')
 print('PASS: resources in lesson endings; eight successful current R scripts; RTL HTML report.')
 print('CMA GUI and online account execution remain unverified, as documented.')

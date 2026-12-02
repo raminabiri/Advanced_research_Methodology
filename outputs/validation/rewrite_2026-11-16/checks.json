@@ -1,0 +1,348 @@
+{
+  "date": "2026-11-16",
+  "scope": "new worked calculations, mapping and local writing status; not fresh R execution",
+  "checks": [
+    {
+      "check": "CMA row identity and denominator conversion",
+      "passed": true,
+      "detail": "all 13 identities and denominators checked"
+    },
+    {
+      "check": "Aronson effect measures",
+      "passed": true,
+      "detail": {
+        "RR": 0.41093865484109393,
+        "OR": 0.39113827349121466,
+        "RD": -0.04661636544422997
+      }
+    },
+    {
+      "check": "synthetic model weights",
+      "passed": true,
+      "detail": {
+        "common_effect_log_mean": -0.28,
+        "assumed_tau2_log_mean": -0.19473684210526315
+      }
+    },
+    {
+      "check": "screening kappa",
+      "passed": true,
+      "detail": "8/24/4/4 synthetic screening table"
+    },
+    {
+      "check": "screening flow",
+      "passed": true,
+      "detail": "30 records -> 24 screened -> 8 requested -> 7 assessed -> 4 reports; 3 studies explicitly hypothetical"
+    },
+    {
+      "check": "DTA predictive values",
+      "passed": true,
+      "detail": "synthetic 10% and 1% prevalence with sensitivity .8 specificity .9"
+    },
+    {
+      "check": "DALY and standardization",
+      "passed": true,
+      "detail": "synthetic only"
+    },
+    {
+      "check": "PAF scenarios",
+      "passed": true,
+      "detail": "binary causal-RR teaching assumptions"
+    },
+    {
+      "check": "contrast and Monte Carlo errors",
+      "passed": true,
+      "detail": "synthetic contrast and MCSE"
+    },
+    {
+      "check": "all 56 modules marked as locally rewritten",
+      "passed": true,
+      "detail": "this is writing status, not expert approval"
+    },
+    {
+      "check": "all seven online companions covered",
+      "passed": true,
+      "detail": "no GUI execution claimed"
+    },
+    {
+      "check": "phase0_prerequisites/M01_epi_stats_refresher lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase0_prerequisites/M02_tools_setup lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase1_sr_foundations/M01_review_types lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase1_sr_foundations/M02_research_question lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase1_sr_foundations/M03_protocol_registration lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase1_sr_foundations/M04_systematic_search lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase1_sr_foundations/M05_screening lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase1_sr_foundations/M06_data_extraction lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase1_sr_foundations/M07_risk_of_bias lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase1_sr_foundations/M08_reporting_appraisal lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase2_meta_analysis_theory/M09_effect_sizes lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase2_meta_analysis_theory/M10_fixed_random_models lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase2_meta_analysis_theory/M11_heterogeneity lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase2_meta_analysis_theory/M12_forest_subgroup_sensitivity lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase2_meta_analysis_theory/M13_publication_bias lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase2_meta_analysis_theory/M14_meta_regression lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase2_meta_analysis_theory/M15_rare_events lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase2_meta_analysis_theory/M16_prevalence_proportions lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase2_meta_analysis_theory/M17_grade_certainty lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase3_cma_track/C01_environment_data_entry lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase3_cma_track/C02_basic_meta_analysis lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase3_cma_track/C03_forest_heterogeneity_subgroups lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase3_cma_track/C04_publication_bias_metaregression lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase3_cma_track/C05_prevalence_rare_multiple_outcomes lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase3_cma_track/C06_full_project lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase4_r_track/R01_r_basics lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase4_r_track/R02_data_prep_escalc lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase4_r_track/R03_meta_metafor_models lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase4_r_track/R04_heterogeneity_influence lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase4_r_track/R05_pubbias_metaregression lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase4_r_track/R06_prevalence_rare_events lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase4_r_track/R07_multilevel_dependent lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase4_r_track/R08_reproducible_reporting lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase5_umbrella_review/M18_rationale_prior lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase5_umbrella_review/M19_question_search_selection lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase5_umbrella_review/M20_amstar2_robis lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase5_umbrella_review/M21_overlap_cca_groove lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase5_umbrella_review/M22_credibility_metaumbrella lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase6_burden_of_disease/M23_concepts_history lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase6_burden_of_disease/M24_metrics_daly lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase6_burden_of_disease/M25_gbd_methods lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase6_burden_of_disease/M26_gbd_results_tool lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase6_burden_of_disease/M27_secondary_analyses lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase6_burden_of_disease/M28_national_subnational lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase6_burden_of_disease/M29_critique_ethics_writing lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase7_advanced_methods/M30_diagnostic_accuracy lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase7_advanced_methods/M31_network_meta_analysis lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase7_advanced_methods/M32_dose_response lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase7_advanced_methods/M33_multilevel_multivariate lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase7_advanced_methods/M34_bayesian lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase7_advanced_methods/M35_ipd_living_rapid_automation lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase7_advanced_methods/M39_masem lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase7_advanced_methods/M40_power_analysis lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase8_capstone/M36_manuscript_writing lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase8_capstone/M37_presentations_peer_review lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    },
+    {
+      "check": "phase8_capstone/M38_final_defense lesson structure",
+      "passed": true,
+      "detail": "resource order and navigation; file links separately checked by check_course.py"
+    }
+  ]
+}

@@ -65,7 +65,7 @@
 | Years lived with disability (YLD) | سال‌های زندگی‌شده با ناتوانی | ۶ |
 | Disability weight | وزن ناتوانی | ۶ |
 | Age-standardised rate | میزان استانداردشده‌ی سنی | ۶ |
-| Uncertainty interval (UI) | فاصله‌ی عدم قطعیت | ۶ |
+| Uncertainty interval (UI) | دامنهٔ برآورد | ۶ |
 | Population attributable fraction (PAF) | کسر منتسب جمعیتی | ۶ |
 | Socio-demographic index (SDI) | شاخص اجتماعی–جمعیتی | ۶ |
 | Network meta-analysis | متاآنالیز شبکه‌ای | ۷ |

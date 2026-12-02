@@ -1,0 +1,4 @@
+result,topic,reported_evidence,source_location,limit,final_judgement_status
+supervised/placebo; HAM-D change;16w,randomization,central computerized randomization,Methods Treatment,all relevant questions and baseline balance still required,not assigned: selected educational evidence only
+supervised/placebo; HAM-D change;16w,measurement,outcome assessors blinded to assignment,Methods Depression Assessment,does not imply participant blinding,not assigned: selected educational evidence only
+supervised/placebo; HAM-D change;16w,missing_data,LOCF reported,Statistical Analysis,does not establish absence of bias,not assigned: selected educational evidence only

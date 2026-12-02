@@ -1,0 +1,156 @@
+[
+  {
+    "script": "phase4_r_track/R01_r_basics/analysis.R",
+    "exit_code": 0,
+    "script_sha256": "dd272413af4a43d3f59a09d4f3cc6ca9d8742b866374d1f7b952a3c37771792c",
+    "log": "outputs/validation/final_audit/fresh/R01_r_basics.log",
+    "verified_utc": "2026-11-16T14:35:21.276527+00:00"
+  },
+  {
+    "script": "phase4_r_track/R02_data_prep_escalc/analysis.R",
+    "exit_code": 0,
+    "script_sha256": "9a9b434d279313e86421c333c48407ff83860f3fbc0ff66872a633df52298ed7",
+    "log": "outputs/validation/final_audit/fresh/R02_data_prep_escalc.log",
+    "verified_utc": "2026-11-16T14:35:21.843999+00:00"
+  },
+  {
+    "script": "phase4_r_track/R03_meta_metafor_models/analysis.R",
+    "exit_code": 0,
+    "script_sha256": "e21d2972529b726597c25d54e1362baad12fc901272819ef5f1f882f03cc1190",
+    "log": "outputs/validation/final_audit/fresh/R03_meta_metafor_models.log",
+    "verified_utc": "2026-11-16T14:35:22.910918+00:00"
+  },
+  {
+    "script": "phase4_r_track/R04_heterogeneity_influence/analysis.R",
+    "exit_code": 0,
+    "script_sha256": "50e345d4a0e4b591576078fa6ac6f9ef00ca7ce29d54314b800318fa8836444a",
+    "log": "outputs/validation/final_audit/fresh/R04_heterogeneity_influence.log",
+    "verified_utc": "2026-11-16T14:35:23.676553+00:00"
+  },
+  {
+    "script": "phase4_r_track/R05_pubbias_metaregression/analysis.R",
+    "exit_code": 0,
+    "script_sha256": "0940850e970d872bdd503f44d5cb9764a77e2f40cac994272c4ba5f0003416b9",
+    "log": "outputs/validation/final_audit/fresh/R05_pubbias_metaregression.log",
+    "verified_utc": "2026-11-16T14:35:27.400565+00:00"
+  },
+  {
+    "script": "phase4_r_track/R06_prevalence_rare_events/analysis.R",
+    "exit_code": 0,
+    "script_sha256": "c031f758c88cb678dd0763b153c07b7a2c93ae84e687221b074da1a64e853c13",
+    "log": "outputs/validation/final_audit/fresh/R06_prevalence_rare_events.log",
+    "verified_utc": "2026-11-16T14:35:28.867662+00:00"
+  },
+  {
+    "script": "phase4_r_track/R07_multilevel_dependent/analysis.R",
+    "exit_code": 0,
+    "script_sha256": "d541602260d898231d13871fc7f2837db13ce57199fe5bc13960580928c27657",
+    "log": "outputs/validation/final_audit/fresh/R07_multilevel_dependent.log",
+    "verified_utc": "2026-11-16T14:35:29.532992+00:00"
+  },
+  {
+    "script": "phase4_r_track/R08_reproducible_reporting/analysis.R",
+    "exit_code": 0,
+    "script_sha256": "0e1caa8b0e93fd8721c47a23a91af2982fa68cc62be5d83e655dc7a2ad30b1ec",
+    "log": "outputs/validation/final_audit/fresh/R08_reproducible_reporting.log",
+    "verified_utc": "2026-11-16T14:35:31.100878+00:00"
+  },
+  {
+    "script": "phase5_umbrella_review/M21_overlap_cca_groove/analysis.R",
+    "exit_code": 0,
+    "script_sha256": "753a1d67183ce58d255eba0115dfc02f9c3ec3a3a611fc890238412a9eaa96b8",
+    "log": "outputs/validation/final_audit/fresh/M21_overlap_cca_groove.log",
+    "verified_utc": "2026-11-16T14:35:31.215064+00:00"
+  },
+  {
+    "script": "phase5_umbrella_review/M22_credibility_metaumbrella/analysis.R",
+    "exit_code": 0,
+    "script_sha256": "00fd01eb459042e2afa915a216b3e6b143e41d4020e0e0e7eceefd25ab855683",
+    "log": "outputs/validation/final_audit/fresh/M22_credibility_metaumbrella.log",
+    "verified_utc": "2026-11-16T14:35:33.282965+00:00"
+  },
+  {
+    "script": "phase6_burden_of_disease/M24_metrics_daly/analysis.R",
+    "exit_code": 0,
+    "script_sha256": "790870a0807b6ef85790612dda19f87421d30411f8151107eaed7ff0dc707abd",
+    "log": "outputs/validation/final_audit/fresh/M24_metrics_daly.log",
+    "verified_utc": "2026-11-16T14:35:33.397305+00:00"
+  },
+  {
+    "script": "phase6_burden_of_disease/M25_gbd_methods/analysis.R",
+    "exit_code": 0,
+    "script_sha256": "6039045a619bf8d84e09b54d0075d98ae7c4a976be256a7001e161513fb19d09",
+    "log": "outputs/validation/final_audit/fresh/M25_gbd_methods.log",
+    "verified_utc": "2026-11-16T14:35:33.511893+00:00"
+  },
+  {
+    "script": "phase6_burden_of_disease/M27_secondary_analyses/analysis.R",
+    "exit_code": 0,
+    "script_sha256": "c3888fe0aac70366881276105a5554be9f4effdac4ce4b027cb8d308da6fc7f5",
+    "log": "outputs/validation/final_audit/fresh/M27_secondary_analyses.log",
+    "verified_utc": "2026-11-16T14:35:33.676494+00:00"
+  },
+  {
+    "script": "phase7_advanced_methods/M30_diagnostic_accuracy/analysis.R",
+    "exit_code": 0,
+    "script_sha256": "6eede444ad7c40c48f4d860c568652cf444e8f654ac6b5f5837999c343a45496",
+    "log": "outputs/validation/final_audit/fresh/M30_diagnostic_accuracy.log",
+    "verified_utc": "2026-11-16T14:35:34.392256+00:00"
+  },
+  {
+    "script": "phase7_advanced_methods/M31_network_meta_analysis/analysis.R",
+    "exit_code": 0,
+    "script_sha256": "bfe237f0c309ce41d7bde7cf171fa40fcee66bf99a83e32f5e665eca6b53c9e1",
+    "log": "outputs/validation/final_audit/fresh/M31_network_meta_analysis.log",
+    "verified_utc": "2026-11-16T14:35:43.624295+00:00"
+  },
+  {
+    "script": "phase7_advanced_methods/M32_dose_response/analysis.R",
+    "exit_code": 0,
+    "script_sha256": "333d782fd7a28cd56f05c0d71e6a2728f6553cec48cbff33aa70fc1693cc710f",
+    "log": "outputs/validation/final_audit/fresh/M32_dose_response.log",
+    "verified_utc": "2026-11-16T14:35:43.889130+00:00"
+  },
+  {
+    "script": "phase7_advanced_methods/M33_multilevel_multivariate/analysis.R",
+    "exit_code": 0,
+    "script_sha256": "7237944521ead28367c75366aa07dc88c7a404b8eb45264e8c50e040617455dd",
+    "log": "outputs/validation/final_audit/fresh/M33_multilevel_multivariate.log",
+    "verified_utc": "2026-11-16T14:35:44.555220+00:00"
+  },
+  {
+    "script": "phase7_advanced_methods/M34_bayesian/analysis.R",
+    "exit_code": 0,
+    "script_sha256": "445f55dc1aac7ea9025e66a3ad87de0109cf709179122b17f04f2c5e36f56817",
+    "log": "outputs/validation/final_audit/fresh/M34_bayesian.log",
+    "verified_utc": "2026-11-16T14:36:39.031941+00:00"
+  },
+  {
+    "script": "phase7_advanced_methods/M35_ipd_living_rapid_automation/analysis.R",
+    "exit_code": 0,
+    "script_sha256": "10c70d9ff7236f58c2145d24169f4550ba12f0a5b3e8c698945aae8f6819f690",
+    "log": "outputs/validation/final_audit/fresh/M35_ipd_living_rapid_automation.log",
+    "verified_utc": "2026-11-16T14:36:39.749452+00:00"
+  },
+  {
+    "script": "phase7_advanced_methods/M39_masem/analysis.R",
+    "exit_code": 0,
+    "script_sha256": "bdc8769d55df114266668e80c3a14cf79505283f9a7676658e19ffe268727fed",
+    "log": "outputs/validation/final_audit/fresh/M39_masem.log",
+    "verified_utc": "2026-11-16T14:36:41.217215+00:00"
+  },
+  {
+    "script": "phase7_advanced_methods/M40_power_analysis/analysis.R",
+    "exit_code": 0,
+    "script_sha256": "e297879eb0aae4e4831ba9236b6d2f9c78bc03f47b6d56a9931fb8f8e3491133",
+    "log": "outputs/validation/final_audit/fresh/M40_power_analysis.log",
+    "verified_utc": "2026-11-16T14:36:51.802585+00:00"
+  },
+  {
+    "script": "phase7_advanced_methods/M34_bayesian/brms_extension.R",
+    "exit_code": 0,
+    "script_sha256": "46b56ed392794075d49562479bf45f990e184661109dfddd4242328f5bdd23e4",
+    "log": "outputs/validation/final_audit/fresh/M34_bayesian_brms.log",
+    "verified_utc": "2026-11-16T14:38:15.508021+00:00"
+  }
+]

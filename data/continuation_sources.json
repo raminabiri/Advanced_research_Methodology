@@ -75,5 +75,68 @@
     ],
     "verified_date": "2026-11-15",
     "verification": "Crossref"
+  },
+  {
+    "doi": "10.7326/M18-0850",
+    "title": [
+      "PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation"
+    ],
+    "verified_date": "2026-12-01",
+    "verification": "Crossref"
+  },
+  {
+    "doi": "10.11124/JBIES-20-00167",
+    "title": [
+      "Updated methodological guidance for the conduct of scoping reviews"
+    ],
+    "journal": [
+      "JBI Evidence Synthesis"
+    ],
+    "verified_date": "2026-12-01",
+    "verification": "Crossref"
+  },
+  {
+    "doi": "10.1186/1748-5908-5-69",
+    "title": [
+      "Scoping studies: advancing the methodology"
+    ],
+    "journal": [
+      "Implementation Science"
+    ],
+    "verified_date": "2026-12-01",
+    "verification": "Crossref"
+  },
+  {
+    "doi": "10.1186/1471-2288-8-45",
+    "title": [
+      "Methods for the thematic synthesis of qualitative research in systematic reviews"
+    ],
+    "journal": [
+      "BMC Medical Research Methodology"
+    ],
+    "verified_date": "2026-12-01",
+    "verification": "Crossref"
+  },
+  {
+    "doi": "10.1186/1471-2288-12-181",
+    "title": [
+      "Enhancing transparency in reporting the synthesis of qualitative research: ENTREQ"
+    ],
+    "journal": [
+      "BMC Medical Research Methodology"
+    ],
+    "verified_date": "2026-12-01",
+    "verification": "Crossref"
+  },
+  {
+    "doi": "10.1186/s13012-017-0688-3",
+    "title": [
+      "Applying GRADE-CERQual to qualitative evidence synthesis findings: introduction to the series"
+    ],
+    "journal": [
+      "Implementation Science"
+    ],
+    "verified_date": "2026-12-01",
+    "verification": "Crossref"
   }
 ]

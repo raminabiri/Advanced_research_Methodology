@@ -1,0 +1,157 @@
+{
+  "date": "2026-11-16",
+  "method": "web tool; read or search metadata as explicitly recorded",
+  "scope": "targeted checks for rewritten teaching; not exhaustive external link validation or video playback",
+  "sources": [
+    {
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-03",
+      "status": "read",
+      "purpose": "eligibility and synthesis questions"
+    },
+    {
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04",
+      "status": "read",
+      "purpose": "search and selection"
+    },
+    {
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05",
+      "status": "read",
+      "purpose": "extraction and provenance"
+    },
+    {
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10",
+      "status": "read",
+      "purpose": "analysis, heterogeneity and moderators"
+    },
+    {
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-13",
+      "status": "read",
+      "purpose": "missing evidence"
+    },
+    {
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14",
+      "status": "read",
+      "purpose": "certainty and absolute effects"
+    },
+    {
+      "url": "https://people.duke.edu/~mababyak/papers/blum_ex_dep_2007.pdf",
+      "status": "read",
+      "purpose": "trial arms; existing example source"
+    },
+    {
+      "url": "https://www.prisma-statement.org/protocols",
+      "status": "read",
+      "purpose": "PRISMA-P scope"
+    },
+    {
+      "url": "https://www.prisma-statement.org/prisma-2020",
+      "status": "read",
+      "purpose": "reporting scope"
+    },
+    {
+      "url": "https://www.bristol.ac.uk/population-health-sciences/projects/robis/",
+      "status": "read",
+      "purpose": "review risk of bias"
+    },
+    {
+      "url": "https://metaumbrella.org/",
+      "status": "read",
+      "purpose": "package/tutorial hub; not GUI execution"
+    },
+    {
+      "url": "https://wviechtb.github.io/metafor/reference/escalc.html",
+      "status": "read",
+      "purpose": "effect and variance arguments"
+    },
+    {
+      "url": "https://wviechtb.github.io/metafor/reference/rma.uni.html",
+      "status": "read",
+      "purpose": "model and inference arguments"
+    },
+    {
+      "url": "https://wviechtb.github.io/metafor/reference/rma.mv.html",
+      "status": "read",
+      "purpose": "V and random structure"
+    },
+    {
+      "url": "https://wviechtb.github.io/metafor/reference/robust.html",
+      "status": "read",
+      "purpose": "cluster-robust inference"
+    },
+    {
+      "url": "https://quarto.org/docs/get-started/hello/rstudio.html",
+      "status": "read",
+      "purpose": "rendering workflow"
+    },
+    {
+      "url": "https://cran.r-project.org/web/packages/mada/vignettes/mada.pdf",
+      "status": "read",
+      "purpose": "diagnostic model"
+    },
+    {
+      "url": "https://cran.r-project.org/web/packages/netmeta/vignettes/netmeta.pdf",
+      "status": "read",
+      "purpose": "network dependence and inference"
+    },
+    {
+      "url": "https://alecri.github.io/software/dosresmeta",
+      "status": "read",
+      "purpose": "dose response author documentation"
+    },
+    {
+      "url": "https://cran.r-project.org/web/packages/bayesmeta/bayesmeta.pdf",
+      "status": "read",
+      "purpose": "posterior and predictive quantities"
+    },
+    {
+      "url": "https://www.who.int/data/global-health-estimates",
+      "status": "search_metadata",
+      "purpose": "health estimates source"
+    },
+    {
+      "url": "https://www.who.int/news-room/questions-and-answers/item/environmental-health-estimations-of-attributable-burden-of-disease-due-to-a-risk-factor",
+      "status": "search_metadata",
+      "purpose": "PAF assumptions"
+    },
+    {
+      "url": "https://www.zotero.org/support/quick_start_guide",
+      "status": "read",
+      "purpose": "reference management"
+    },
+    {
+      "url": "https://help.rayyan.ai/hc/en-us",
+      "status": "read",
+      "purpose": "current help; no account execution"
+    },
+    {
+      "url": "https://support.covidence.org/en",
+      "status": "read",
+      "purpose": "current help; no account execution"
+    },
+    {
+      "url": "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html",
+      "status": "read",
+      "purpose": "authorship and AI attribution"
+    },
+    {
+      "url": "https://www.meta-analysis.com/pages/tutorials.php",
+      "status": "unavailable",
+      "purpose": "no new interface/menu claims"
+    },
+    {
+      "url": "https://www.healthdata.org/data-tools-practices/interactive-visuals/gbd-results",
+      "status": "403",
+      "purpose": "no download verified"
+    },
+    {
+      "url": "https://amstar.ca/Amstar-2.php",
+      "status": "404",
+      "purpose": "no claim of successful access"
+    },
+    {
+      "url": "https://openmx.ssri.psu.edu/",
+      "status": "timeout",
+      "purpose": "no fresh installed-version assertion"
+    }
+  ]
+}

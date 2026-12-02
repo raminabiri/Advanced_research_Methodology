@@ -1,0 +1,5 @@
+study_id,intervention,comparator,decision,dependency,source_location,decision_provenance
+BLUMENTHAL2007,supervised_exercise,placebo,candidate,same_study; placebo shared by first two comparisons,article p1 abstract; Methods Treatment,educational rule; not original authors decision
+BLUMENTHAL2007,home_exercise,placebo,candidate,same_study; placebo shared by first two comparisons,article p1 abstract; Methods Treatment,educational rule; not original authors decision
+BLUMENTHAL2007,supervised_exercise,sertraline,outside_target_comparison,same_study; placebo shared by first two comparisons,article p1 abstract; Methods Treatment,educational rule; not original authors decision
+BLUMENTHAL2007,supervised_exercise,home_exercise,outside_target_comparison,same_study; placebo shared by first two comparisons,article p1 abstract; Methods Treatment,educational rule; not original authors decision

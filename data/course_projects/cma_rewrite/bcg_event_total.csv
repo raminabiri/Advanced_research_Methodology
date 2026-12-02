@@ -1,0 +1,14 @@
+study_id,author,year,event_vaccine,total_vaccine,event_control,total_control,alloc,ablat,derivation
+1,Aronson,1948,4,123,11,139,random,44,totals=positive+negative; source=data/shared/bcg.csv
+2,Ferguson & Simes,1949,6,306,29,303,random,55,totals=positive+negative; source=data/shared/bcg.csv
+3,Rosenthal et al,1960,3,231,11,220,random,42,totals=positive+negative; source=data/shared/bcg.csv
+4,Hart & Sutherland,1977,62,13598,248,12867,random,52,totals=positive+negative; source=data/shared/bcg.csv
+5,Frimodt-Moller et al,1973,33,5069,47,5808,alternate,13,totals=positive+negative; source=data/shared/bcg.csv
+6,Stein & Aronson,1953,180,1541,372,1451,alternate,44,totals=positive+negative; source=data/shared/bcg.csv
+7,Vandiviere et al,1973,8,2545,10,629,random,19,totals=positive+negative; source=data/shared/bcg.csv
+8,TPT Madras,1980,505,88391,499,88391,random,13,totals=positive+negative; source=data/shared/bcg.csv
+9,Coetzee & Berjak,1968,29,7499,45,7277,random,27,totals=positive+negative; source=data/shared/bcg.csv
+10,Rosenthal et al,1961,17,1716,65,1665,systematic,42,totals=positive+negative; source=data/shared/bcg.csv
+11,Comstock et al,1974,186,50634,141,27338,systematic,18,totals=positive+negative; source=data/shared/bcg.csv
+12,Comstock & Webster,1969,5,2498,3,2341,systematic,33,totals=positive+negative; source=data/shared/bcg.csv
+13,Comstock et al,1976,27,16913,29,17854,systematic,33,totals=positive+negative; source=data/shared/bcg.csv

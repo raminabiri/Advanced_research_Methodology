@@ -20,20 +20,22 @@
 | SWiM | ۱۰ و ۱۲ | [کارگاه](../phase2_meta_analysis_theory/M12_forest_subgroup_sensitivity/lesson.md#tool-workshop) | [تمرین](../phase2_meta_analysis_theory/M12_forest_subgroup_sensitivity/exercises.md#tool-exercises) | [پاسخ](../phase2_meta_analysis_theory/M12_forest_subgroup_sensitivity/solutions.md#tool-solutions) |
 | ROB-ME | ۱۰ | [کارگاه](../phase2_meta_analysis_theory/M13_publication_bias/lesson.md#tool-workshop) | [تمرین](../phase2_meta_analysis_theory/M13_publication_bias/exercises.md#tool-exercises) | [پاسخ](../phase2_meta_analysis_theory/M13_publication_bias/solutions.md#tool-solutions) |
 | GRADE | طراحی در ۲؛ اجرا در ۱۱ | [کارگاه](../phase2_meta_analysis_theory/M17_grade_certainty/lesson.md#tool-workshop) | [تمرین](../phase2_meta_analysis_theory/M17_grade_certainty/exercises.md#tool-exercises) | [پاسخ](../phase2_meta_analysis_theory/M17_grade_certainty/solutions.md#tool-solutions) |
+| ENTREQ | گزارش سنتز شواهد کیفی | [درس](../phase1_sr_foundations/M10_qualitative_evidence_synthesis/lesson.md) | [تمرین](../phase1_sr_foundations/M10_qualitative_evidence_synthesis/exercises.md) | [پاسخ](../phase1_sr_foundations/M10_qualitative_evidence_synthesis/solutions.md) |
+| GRADE-CERQual | اعتماد به یافته‌های سنتز کیفی | [درس](../phase1_sr_foundations/M10_qualitative_evidence_synthesis/lesson.md) | [تمرین](../phase1_sr_foundations/M10_qualitative_evidence_synthesis/exercises.md) | [پاسخ](../phase1_sr_foundations/M10_qualitative_evidence_synthesis/solutions.md) |
 | PRIOR | طراحی و گزارش آمبرلا | [کارگاه](../phase5_umbrella_review/M18_rationale_prior/lesson.md#tool-workshop) | [تمرین](../phase5_umbrella_review/M18_rationale_prior/exercises.md#tool-exercises) | [پاسخ](../phase5_umbrella_review/M18_rationale_prior/solutions.md#tool-solutions) |
 | AMSTAR 2 | پس از انتخاب مرورها در آمبرلا | [کارگاه](../phase5_umbrella_review/M20_amstar2_robis/lesson.md#tool-workshop) | [تمرین](../phase5_umbrella_review/M20_amstar2_robis/exercises.md#tool-exercises) | [پاسخ](../phase5_umbrella_review/M20_amstar2_robis/solutions.md#tool-solutions) |
 | ROBIS | پس از انتخاب مرورها در آمبرلا | [کارگاه](../phase5_umbrella_review/M20_amstar2_robis/lesson.md#tool-workshop) | [تمرین](../phase5_umbrella_review/M20_amstar2_robis/exercises.md#tool-exercises) | [پاسخ](../phase5_umbrella_review/M20_amstar2_robis/solutions.md#tool-solutions) |
 | GATHER | طراحی و گزارش بار بیماری | [کارگاه](../phase6_burden_of_disease/M28_national_subnational/lesson.md#tool-workshop) | [تمرین](../phase6_burden_of_disease/M28_national_subnational/exercises.md#tool-exercises) | [پاسخ](../phase6_burden_of_disease/M28_national_subnational/solutions.md#tool-solutions) |
-| PRISMA-ScR | طراحی و گزارش مرور حیطه‌ای | [کارگاه](../phase1_sr_foundations/M01_review_types/lesson.md#tool-workshop) | [تمرین](../phase1_sr_foundations/M01_review_types/exercises.md#tool-exercises) | [پاسخ](../phase1_sr_foundations/M01_review_types/solutions.md#tool-solutions) |
+| PRISMA-ScR | طراحی و گزارش مرور حیطه‌ای | [درس کامل](../phase1_sr_foundations/M09_scoping_review/lesson.md) | [تمرین](../phase1_sr_foundations/M09_scoping_review/exercises.md) | [پاسخ](../phase1_sr_foundations/M09_scoping_review/solutions.md) |
 
 ## موارد تکمیلی در جای مناسب
 
 - PRISMA-S و PRESS: جست‌وجو، M04؛ با دو هدف جدا.
 - SWiM: سنتز بدون متاآنالیز، M12؛ پیوند به گزارش‌دهی M08.
-- PRISMA-ScR: کارگاه آغازین در M01؛ مسیر کامل مرور حیطه‌ای در توسعهٔ بعدی.
+- PRISMA-ScR: معرفی در M01 و مسیر آموزشی کامل در P1-M09.
 - QUADAS-3: ارزیابی خطر سوگیری M07 و کاربرد دوباره در دقت تشخیصی M30.
 - PRISMA-DTA، PRISMA-NMA و CINeMA: در مسیرهای M30 و M31؛ کارگاه‌های این فهرست جای آموزش کامل آن‌ها نیستند.
-- GRADE-CERQual و ENTREQ: در سرفصل سنتز شواهد کیفی؛ با GRADE اثر مداخله یکی نیستند.
+- GRADE-CERQual و ENTREQ: مسیر کامل مقدماتی در P1-M10؛ با GRADE اثر مداخله یکی نیستند.
 - ماتریس هم‌پوشانی، CCA و GROOVE: در M21؛ ابزارهای هم‌پوشانی را با ارزیابی خطر سوگیری مرور یکی نگیرید.
 
 ## قرارداد پاسخ آموزشی

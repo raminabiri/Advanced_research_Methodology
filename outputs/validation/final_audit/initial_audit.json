@@ -1,0 +1,87 @@
+{
+  "verified_utc": "2026-11-16T14:08:47.344883+00:00",
+  "scope": "initial availability and isolated fresh execution; not complete scientific approval or GUI validation",
+  "package_availability": {
+    "metafor": true,
+    "meta": false,
+    "metaumbrella": false,
+    "mada": false,
+    "netmeta": false,
+    "dosresmeta": false,
+    "bayesmeta": false,
+    "metaSEM": false,
+    "lme4": false,
+    "clubSandwich": false,
+    "brms": false,
+    "robvis": true
+  },
+  "runs": [
+    {
+      "script": "phase4_r_track/R01_r_basics/analysis.R",
+      "sha256": "dd272413af4a43d3f59a09d4f3cc6ca9d8742b866374d1f7b952a3c37771792c",
+      "exit_code": 0,
+      "log": "outputs/validation/final_audit/R01_r_basics.log"
+    },
+    {
+      "script": "phase4_r_track/R02_data_prep_escalc/analysis.R",
+      "sha256": "9a9b434d279313e86421c333c48407ff83860f3fbc0ff66872a633df52298ed7",
+      "exit_code": 0,
+      "log": "outputs/validation/final_audit/R02_data_prep_escalc.log"
+    },
+    {
+      "script": "phase4_r_track/R04_heterogeneity_influence/analysis.R",
+      "sha256": "50e345d4a0e4b591576078fa6ac6f9ef00ca7ce29d54314b800318fa8836444a",
+      "exit_code": 0,
+      "log": "outputs/validation/final_audit/R04_heterogeneity_influence.log"
+    },
+    {
+      "script": "phase4_r_track/R08_reproducible_reporting/analysis.R",
+      "sha256": "0e1caa8b0e93fd8721c47a23a91af2982fa68cc62be5d83e655dc7a2ad30b1ec",
+      "exit_code": 0,
+      "log": "outputs/validation/final_audit/R08_reproducible_reporting.log"
+    },
+    {
+      "script": "phase5_umbrella_review/M21_overlap_cca_groove/analysis.R",
+      "sha256": "753a1d67183ce58d255eba0115dfc02f9c3ec3a3a611fc890238412a9eaa96b8",
+      "exit_code": 0,
+      "log": "outputs/validation/final_audit/M21_overlap_cca_groove.log"
+    },
+    {
+      "script": "phase6_burden_of_disease/M24_metrics_daly/analysis.R",
+      "sha256": "790870a0807b6ef85790612dda19f87421d30411f8151107eaed7ff0dc707abd",
+      "exit_code": 0,
+      "log": "outputs/validation/final_audit/M24_metrics_daly.log"
+    },
+    {
+      "script": "phase6_burden_of_disease/M25_gbd_methods/analysis.R",
+      "sha256": "6039045a619bf8d84e09b54d0075d98ae7c4a976be256a7001e161513fb19d09",
+      "exit_code": 0,
+      "log": "outputs/validation/final_audit/M25_gbd_methods.log"
+    },
+    {
+      "script": "phase6_burden_of_disease/M27_secondary_analyses/analysis.R",
+      "sha256": "c3888fe0aac70366881276105a5554be9f4effdac4ce4b027cb8d308da6fc7f5",
+      "exit_code": 0,
+      "log": "outputs/validation/final_audit/M27_secondary_analyses.log"
+    }
+  ],
+  "missing_packages": [
+    "meta",
+    "metaumbrella",
+    "mada",
+    "netmeta",
+    "dosresmeta",
+    "bayesmeta",
+    "metaSEM",
+    "lme4",
+    "clubSandwich",
+    "brms"
+  ],
+  "quarto_on_PATH": null,
+  "browser_executables": {
+    "google-chrome": "/usr/bin/google-chrome",
+    "firefox": "/usr/bin/firefox"
+  },
+  "gui_execution_performed": false,
+  "original_execution_artifacts_overwritten": false
+}
