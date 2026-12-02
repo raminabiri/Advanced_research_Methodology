@@ -2,6 +2,7 @@
 title: "گزارش بازتحلیل آموزشی BCG"
 lang: fa
 dir: rtl
+toc-title: "فهرست"
 format:
   html:
     embed-resources: true
@@ -11,6 +12,19 @@ execute:
   warning: true
   error: false
 ---
+
+<style>
+/* Keep Latin code and numerical result columns readable inside Persian prose. */
+pre, pre code, code.sourceCode {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: left;
+}
+.cell-output-display table {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+</style>
 
 این سند یک بازتحلیل آموزشی از فایل منتشرشده است؛ مرور تازه یا راهنمای درمان نیست. همهٔ ردیف‌های پروندهٔ داده الزاماً تصادفی نیستند. منابع: [مقالهٔ واقعی](https://pubmed.ncbi.nlm.nih.gov/8309034/) و [شرح داده](https://wviechtb.github.io/metadat/reference/dat.bcg.html).
 
