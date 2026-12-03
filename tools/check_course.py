@@ -6,14 +6,17 @@ r=Path(__file__).resolve().parents[1]
 manifest=json.loads((r/'00_admin/course_manifest.json').read_text())
 assert len(manifest)==58
 broken=[]
-for p in r.rglob('*.md'):
- if any(x.startswith('.') for x in p.relative_to(r).parts):continue
+ignored_dirs={'.git','.quarto','__pycache__','dist','gen','node_modules','target'}
+markdown_files=(p for p in r.rglob('*.md')
+                if not any(x.startswith('.') or x in ignored_dirs for x in p.relative_to(r).parts))
+markdown_files=list(markdown_files)
+for p in markdown_files:
  for u in re.findall(r'\]\(([^)]+)\)',p.read_text()):
   if u.startswith(('http://','https://','#','/','mailto:')):continue
   target=u.split('#')[0].strip('<>')
   if target and not (p.parent/target).exists():broken.append((str(p.relative_to(r)),u))
 assert not broken,broken
-assert not [p for p in r.rglob('*.md') if p.name in ['references.md','videos.md']]
+assert not [p for p in markdown_files if p.name in ['references.md','videos.md']]
 for row in manifest:
  m=r/row['path']
  for name in ['README.md','lesson.md','exercises.md','solutions.md']:assert (m/name).is_file(),(m,name)

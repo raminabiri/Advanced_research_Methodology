@@ -1,0 +1,103 @@
+name: SRMA desktop packages
+
+on:
+  push:
+    tags:
+      - "srma-desktop-v*"
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build ${{ matrix.platform }}
+    runs-on: ${{ matrix.os }}
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: linux-x64
+            os: ubuntu-22.04
+            config: src-tauri/tauri.linux.conf.json
+          - platform: windows-x64
+            os: windows-latest
+            config: src-tauri/tauri.windows.conf.json
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: desktop/package-lock.json
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Set up Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Install Linux build dependencies
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes \
+            build-essential curl file libayatana-appindicator3-dev \
+            libssl-dev libwebkit2gtk-4.1-dev libxdo-dev librsvg2-dev patchelf
+
+      - name: Install JavaScript dependencies
+        working-directory: desktop
+        run: npm ci
+
+      - name: Build Windows installer
+        if: runner.os == 'Windows'
+        working-directory: desktop
+        run: npm run tauri build -- --config ${{ matrix.config }}
+
+      - name: Build Linux packages
+        if: runner.os == 'Linux'
+        working-directory: desktop
+        run: npm run tauri build -- --config ${{ matrix.config }}
+
+      - name: Upload packages
+        uses: actions/upload-artifact@v4
+        with:
+          name: srma-desktop-${{ matrix.platform }}
+          path: desktop/src-tauri/target/release/bundle/
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    name: Publish GitHub release
+    if: startsWith(github.ref, 'refs/tags/srma-desktop-v')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download platform packages
+        uses: actions/download-artifact@v4
+        with:
+          pattern: srma-desktop-*
+          path: release-assets
+          merge-multiple: true
+
+      - name: Create checksums and publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mapfile -d '' assets < <(find release-assets -type f -print0 | sort -z)
+          if [ "${#assets[@]}" -eq 0 ]; then
+            echo "No desktop packages were downloaded." >&2
+            exit 1
+          fi
+          find release-assets -type f -print0 | sort -z | xargs -0 sha256sum > release-assets/SHA256SUMS
+          gh release create "$GITHUB_REF_NAME" "${assets[@]}" release-assets/SHA256SUMS \
+            --repo "$GITHUB_REPOSITORY" \
+            --verify-tag \
+            --title "SRMA Desktop ${GITHUB_REF_NAME#srma-desktop-v}" \
+            --notes "بسته‌های دسکتاپ Windows و Linux برای دورهٔ مرور نظام‌مند و متاآنالیز. هش SHA-256 فایل‌ها در SHA256SUMS آمده است."
